@@ -32,7 +32,7 @@
 #include "msc.h"
 #include "fatimg.h"
 
-#define VERSION "0.3.0"
+#define VERSION "0.3.1"
 #define FLASH_SIZE 0x02000000u   /* the fx-CG50's flash: 32 MB at 0x80000000 */
 
 #define R8(a)  (*(volatile uint8_t  *)(a))
